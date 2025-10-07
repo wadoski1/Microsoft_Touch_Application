@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: bbec1e127cf71bd4a9ff76bd020c2ba1
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Aptos Mono
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 8a98bc5458ec6ca42a778c4b7cb3d8af, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

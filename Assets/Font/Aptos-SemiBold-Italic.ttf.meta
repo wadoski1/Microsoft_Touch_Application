@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: a37730ee4cfa3ce4b99038f00b426f61
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Aptos
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 505902079380b1f40b61181162c34c4b, type: 3}
+  - {fileID: 12800000, guid: a167603e755c6624d8c4c2750d63bf56, type: 3}
+  - {fileID: 12800000, guid: 4061382b0c550b84291baf1cc2cae0b5, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

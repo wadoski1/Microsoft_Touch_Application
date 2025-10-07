@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 96bcd8a954cf1fd4ab7cfe0bb54d6510
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Aptos Narrow
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 536060ea9341bfb40a93e1138b268fa9, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

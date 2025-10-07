@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: ecf9a8dac9671084bac932e4f0171703
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Aptos Serif
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 066650a4e0c438c4284a3d12bc045f97, type: 3}
+  - {fileID: 12800000, guid: 45fe01bd6eea37d41975e9c3bd96a601, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

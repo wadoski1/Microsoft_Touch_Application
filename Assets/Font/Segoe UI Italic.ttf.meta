@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: efeb318ec922f8d4f8c6f8df4570483d
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Segoe UI
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: f836dcfa4fc83f34a8d27ae10edb37a1, type: 3}
+  - {fileID: 12800000, guid: eb42869a1715bf74aa1bfb520c899a09, type: 3}
+  - {fileID: 12800000, guid: ddc9446a66edfea47a9b42149bc74e8b, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
